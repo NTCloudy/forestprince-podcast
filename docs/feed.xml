@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>深林之劍，王座之誓｜有聲書</title>
+    <link>https://ntcloudy.github.io/forestprince-podcast/</link>
+    <atom:link href="https://ntcloudy.github.io/forestprince-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <description>《深林之劍，王座之誓》有聲書。暮霧深林裡的孤身劍士路西恩，救下家破人亡、孤身逃亡的落難貴族千金希爾薇亞。從雪林木屋相依為命，到鐵面副帥並肩收復西境、朝堂儲君試煉與盛大加冕。中世紀王國劍術 × 並肩復仇與成長 × 慢熱純情戀愛。</description>
+    <itunes:author>NTCloudy</itunes:author>
+    <itunes:owner><itunes:name>NTCloudy</itunes:name><itunes:email>robinhood126936@gmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://ntcloudy.github.io/forestprince-podcast/img/cover.jpg"/>
+    <itunes:category text="Fiction"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>深林之劍，王座之誓｜第一章　私奔</title>
+      <description>《深林之劍，王座之誓》第一卷「雪林木屋」　第一章　私奔。</description>
+      <enclosure url="https://github.com/NTCloudy/forestprince-podcast/releases/download/audio/e001.mp3" length="7662188" type="audio/mpeg"/>
+      <guid isPermaLink="false">forestprince-e001.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:01:00 +0800</pubDate>
+      <itunes:duration>957</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/forestprince-podcast/img/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
